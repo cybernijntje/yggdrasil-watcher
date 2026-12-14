@@ -1,0 +1,39 @@
+name: Check nieuwe producten
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # elk kwartier (GitHub kan een paar minuten later starten)
+  workflow_dispatch:          # handmatig starten via het tabblad Actions
+
+permissions:
+  contents: write             # nodig om state.json terug te schrijven
+
+concurrency:
+  group: product-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Producten controleren
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 check_products.py
+
+      - name: Status opslaan
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain -- state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Productstatus bijgewerkt"
+            git pull --rebase --quiet
+            git push
+          else
+            echo "Geen wijzigingen."
+          fi
