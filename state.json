@@ -1,0 +1,421 @@
+{
+  "fail_count": 0,
+  "last_heartbeat": "2026-12-14T10:09:42+00:00",
+  "products": {
+    "107794815": {
+      "image": "https://assets.bigcartel.com/product_images/429454968/image3-Photoroom+_2_.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "YM Acc. Bag ",
+      "options": {
+        "437433441": {
+          "name": "Black",
+          "sold_out": false
+        },
+        "437433444": {
+          "name": "Red - Rev2",
+          "sold_out": true
+        },
+        "437433447": {
+          "name": "Bone - Rev2",
+          "sold_out": true
+        },
+        "437433450": {
+          "name": "Dark Blue - Rev2",
+          "sold_out": true
+        },
+        "437433453": {
+          "name": "Charcoal - Rev2",
+          "sold_out": true
+        },
+        "489303126": {
+          "name": "Denim Blue",
+          "sold_out": false
+        },
+        "489303129": {
+          "name": "Hot Pink ",
+          "sold_out": false
+        },
+        "489303132": {
+          "name": "Lavender",
+          "sold_out": false
+        }
+      },
+      "price": 4.99,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/mat-misc-bag-small-ym"
+    },
+    "108387090": {
+      "image": "https://assets.bigcartel.com/product_images/429455145/image1-Photoroom+_2_.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Top Cut - Pro, Gloss Sleeves",
+      "options": {
+        "432828723": {
+          "name": "Pearl White",
+          "sold_out": false
+        },
+        "486399123": {
+          "name": "Pearl Pink",
+          "sold_out": false
+        },
+        "486399126": {
+          "name": "Pearl Sky Blue",
+          "sold_out": false
+        }
+      },
+      "price": 6.0,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/top-cut-pro-sleeves"
+    },
+    "109265343": {
+      "image": "https://assets.bigcartel.com/product_images/397261467/64CBEA260E5FA1B3F72AE255075ED3D4.jpg?auto=format&fit=max&h=1000&w=1000",
+      "name": "CLASSIC I, 100+ Deck Box ",
+      "options": {
+        "437060163": {
+          "name": "Deep Blue ",
+          "sold_out": true
+        },
+        "445948341": {
+          "name": "Gold Yellow",
+          "sold_out": true
+        },
+        "445948344": {
+          "name": "Maroon Red",
+          "sold_out": true
+        },
+        "445948347": {
+          "name": "Bone White ",
+          "sold_out": true
+        },
+        "445948350": {
+          "name": "Obsidian Black",
+          "sold_out": true
+        }
+      },
+      "price": 40.0,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/classic-i-sw-deck-box"
+    },
+    "109871451": {
+      "image": "https://assets.bigcartel.com/product_images/429455016/ym-calc-case-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "YM Leather Calc Case",
+      "options": {
+        "439877451": {
+          "name": "Bone",
+          "sold_out": true
+        },
+        "447384861": {
+          "name": "Purple",
+          "sold_out": false
+        },
+        "447384867": {
+          "name": "Blue",
+          "sold_out": false
+        },
+        "447384870": {
+          "name": "Red",
+          "sold_out": false
+        }
+      },
+      "price": 26.99,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/ym-calc-case"
+    },
+    "112912764": {
+      "image": "https://assets.bigcartel.com/product_images/402715104/Capture.JPG?auto=format&fit=max&h=1000&w=1000",
+      "name": "M3 Finch - Blank",
+      "options": {
+        "453234276": {
+          "name": "Standard Blank",
+          "sold_out": true
+        }
+      },
+      "price": 18.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/m3-finch-blank"
+    },
+    "119330901": {
+      "image": "https://assets.bigcartel.com/product_images/424820787/SBW+BOX.JPG?auto=format&fit=max&h=1000&w=1000",
+      "name": "Steamboat Adventure - SW Deck Box",
+      "options": {
+        "482772705": {
+          "name": "Steamboat Adventure - SW Deck Box",
+          "sold_out": false
+        }
+      },
+      "price": 32.99,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/steamboat-adventure-sw-deck-box"
+    },
+    "119371956": {
+      "image": "https://assets.bigcartel.com/product_images/435748938/m4+cny.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M4.2 Sherbet",
+      "options": {
+        "482984739": {
+          "name": "CNY YOTS ALT, M4.2 Sherbet",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/cny-yots-alt-m42-sherbet"
+    },
+    "120924768": {
+      "image": "https://assets.bigcartel.com/product_images/434168928/day+1+raleigh+2.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 1 - EDISON SINGLES",
+      "options": {
+        "490575285": {
+          "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 1 - EDISON SINGLES",
+          "sold_out": false
+        }
+      },
+      "price": 65.0,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/lds-raleigh-2-ygo-tournament-day-1-edison-singles"
+    },
+    "121006473": {
+      "image": "https://assets.bigcartel.com/product_images/434168949/day+2+raleigh+2.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 2 - EDISON SINGLES ",
+      "options": {
+        "490972818": {
+          "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 2 - EDISON SINGLES ",
+          "sold_out": false
+        }
+      },
+      "price": 40.0,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/lds-raleigh-2-ygo-tournament-day-2-edison-singles"
+    },
+    "121157847": {
+      "image": "https://assets.bigcartel.com/product_images/431878449/DOLLS+LOST+ART+CENTER+LOGOGREY+BLACK.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Dolls - Lost Art, M4.2 Overcast - PROTOTYPE",
+      "options": {
+        "491757417": {
+          "name": "Dolls - Lost Art, M4.2 Overcast - PROTOTYPE",
+          "sold_out": true
+        }
+      },
+      "price": 72.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/doll-lart-1"
+    },
+    "121494273": {
+      "image": "https://assets.bigcartel.com/product_images/432438036/CNY+POSI+09092026+slate.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M4.2 Slate",
+      "options": {
+        "493403853": {
+          "name": "CNY YOTS ALT, M4.2 Slate",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/copy-of-cny-yots-alt-m1-emerald"
+    },
+    "121627962": {
+      "image": "https://assets.bigcartel.com/product_images/432926166/Untitled-1.png?auto=format&fit=max&h=1000&w=1000",
+      "name": " Dolls - Lost Art, M7 Rust",
+      "options": {
+        "494053362": {
+          "name": " Dolls - Lost Art, M7 Rust",
+          "sold_out": true
+        }
+      },
+      "price": 72.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/dolls-lost-art-m7-rust"
+    },
+    "121628463": {
+      "image": "https://assets.bigcartel.com/product_images/432927915/cny+M8+ROBIN.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M8B Robin",
+      "options": {
+        "494055621": {
+          "name": "CNY YOTS ALT, M8B Robin",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/cny-yots-alt-m8robin"
+    },
+    "121628571": {
+      "image": "https://assets.bigcartel.com/product_images/432927735/cny+M7+MOON+NAV7Y.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M7 Moon",
+      "options": {
+        "494055900": {
+          "name": "CNY YOTS ALT, M7 Moon",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/cny-yots-alt-m7-moon"
+    },
+    "121765665": {
+      "image": "https://assets.bigcartel.com/product_images/433433577/IMG_9559-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Cosmic Frontlines, M7 Pleiades - Super",
+      "options": {
+        "494664774": {
+          "name": "Cosmic Frontlines, M7 Pleiades - Super",
+          "sold_out": true
+        }
+      },
+      "price": 67.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/copy-of-cosmic-frontlines-m7bluesuper"
+    },
+    "122392023": {
+      "image": "https://assets.bigcartel.com/product_images/435748740/m7+cny+pink.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M7 Coral LIMITED ",
+      "options": {
+        "497564361": {
+          "name": "CNY YOTS ALT, M7 Coral LIMITED ",
+          "sold_out": true
+        }
+      },
+      "price": 59.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/copy-of-cny-yots-alt-m7-coral"
+    },
+    "122392125": {
+      "image": "https://assets.bigcartel.com/product_images/435749037/m7+green+cny.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "CNY YOTS ALT, M7 Olive",
+      "options": {
+        "497565048": {
+          "name": "CNY YOTS ALT, M7 Olive",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/cny-yots-alt-m7-olive"
+    },
+    "122392194": {
+      "image": "https://assets.bigcartel.com/product_images/435749211/m7+pink.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Classic II, M7 Coral",
+      "options": {
+        "497565198": {
+          "name": "Classic II, M7 Coral",
+          "sold_out": false
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/classic-ii-m7-coral"
+    },
+    "122392212": {
+      "image": "https://assets.bigcartel.com/product_images/435749271/m7+blue.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Classic II, M7 Pleiades",
+      "options": {
+        "497565243": {
+          "name": "Classic II, M7 Pleiades",
+          "sold_out": false
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/classic-ii-m7-pleiades"
+    },
+    "122392248": {
+      "image": "https://assets.bigcartel.com/product_images/435749412/m7+pruple.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Classic II, M7 Lavender",
+      "options": {
+        "497565315": {
+          "name": "Classic II, M7 Lavender",
+          "sold_out": true
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/classic-ii-m7-lavender"
+    },
+    "122392344": {
+      "image": "https://assets.bigcartel.com/product_images/435749796/naruto.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Eternal Rivals, M7 Nimbus - SUPER",
+      "options": {
+        "497565651": {
+          "name": "Eternal Rivals, M7 Nimbus - SUPER",
+          "sold_out": true
+        }
+      },
+      "price": 74.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/eternal-rivals-m7-nimbus-super"
+    },
+    "122392419": {
+      "image": "https://assets.bigcartel.com/product_images/435750096/IMG_0007.jpg?auto=format&fit=max&h=1000&w=1000",
+      "name": "Captain & Blade, M8B Black - PROTOTYPE",
+      "options": {
+        "497566407": {
+          "name": "Captain & Blade, M8B Black - PROTOTYPE",
+          "sold_out": false
+        }
+      },
+      "price": 54.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/captain-blade-m8b-black-prototype"
+    },
+    "122392497": {
+      "image": "https://assets.bigcartel.com/product_images/435750327/dc+hybrid-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Devil & Comet, M4.2 Mako - SUPER",
+      "options": {
+        "497566611": {
+          "name": "Devil & Comet, M4.2 Mako - SUPER",
+          "sold_out": true
+        }
+      },
+      "price": 67.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/devil-comet-m42-mako-super"
+    },
+    "122392821": {
+      "image": "https://assets.bigcartel.com/product_images/435751377/915918765_1186964347096001_1148070133130449439_n-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Classic II, M4.0 Brown - Sublimated ",
+      "options": {
+        "497568435": {
+          "name": "Classic II, M4.0 Brown - Sublimated ",
+          "sold_out": true
+        }
+      },
+      "price": 47.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/classic-ii-m40-brown-sublimated"
+    },
+    "122392905": {
+      "image": "https://assets.bigcartel.com/product_images/435751623/572487216_846905738290206_5176601045770143977_n-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Hallowed Lords, M4.0 Red ",
+      "options": {
+        "497568537": {
+          "name": "Hallowed Lords, M4.0 Red ",
+          "sold_out": true
+        }
+      },
+      "price": 50.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/hallowed-lords-m40-red"
+    },
+    "122393028": {
+      "image": "https://assets.bigcartel.com/product_images/435752121/518722008_17991601694818120_8616209256489306525_n-Photoroom.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "Epitome II, M4.0 Grey",
+      "options": {
+        "497569218": {
+          "name": "Epitome II, M4.0 Grey",
+          "sold_out": true
+        }
+      },
+      "price": 50.99,
+      "status": "sold-out",
+      "url": "https://www.yggdrasilmaterias.com/product/epitome-ii-m40-grey"
+    },
+    "122619444": {
+      "image": "https://assets.bigcartel.com/product_images/436665105/day+2+raleigh+2+3V3.png?auto=format&fit=max&h=1000&w=1000",
+      "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 2 - EDISON 3v3",
+      "options": {
+        "498603375": {
+          "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 2 - EDISON 3v3",
+          "sold_out": false
+        }
+      },
+      "price": 120.0,
+      "status": "active",
+      "url": "https://www.yggdrasilmaterias.com/product/lds-raleigh-2-ygo-tournament-day-2-edison3v3"
+    }
+  }
+}
