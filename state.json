@@ -416,6 +416,22 @@
       "price": 120.0,
       "status": "active",
       "url": "https://www.yggdrasilmaterias.com/product/lds-raleigh-2-ygo-tournament-day-2-edison3v3"
+    },
+    "122857665": {
+      "image": null,
+      "name": "LDS LAS VEGAS 2, YGO TOURNAMENT,  DAY 1 - EDISON SINGLES",
+      "options": {},
+      "price": null,
+      "status": "coming-soon",
+      "url": "https://www.yggdrasilmaterias.com/product/lds-lasvegas-2-ygo-tournament-day-1-edison-singles"
+    },
+    "122858160": {
+      "image": null,
+      "name": "LDS LAS VEGAS 2, YGO TOURNAMENT,  DAY 2 - EDISON CHAMPIONSHIP",
+      "options": {},
+      "price": null,
+      "status": "coming-soon",
+      "url": "https://www.yggdrasilmaterias.com/product/lds-las-vegas-2-ygo-tournament-day-2-edison-championship"
     }
   }
 }
