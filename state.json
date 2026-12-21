@@ -1,6 +1,6 @@
 {
   "fail_count": 0,
-  "last_heartbeat": "2026-12-14T10:09:42+00:00",
+  "last_heartbeat": "2026-12-21T16:02:06+00:00",
   "products": {
     "107794815": {
       "image": "https://assets.bigcartel.com/product_images/429454968/image3-Photoroom+_2_.png?auto=format&fit=max&h=1000&w=1000",
@@ -49,7 +49,7 @@
       "options": {
         "432828723": {
           "name": "Pearl White",
-          "sold_out": false
+          "sold_out": true
         },
         "486399123": {
           "name": "Pearl Pink",
