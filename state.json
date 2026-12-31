@@ -163,11 +163,11 @@
       "options": {
         "490575285": {
           "name": "LDS RALEIGH 2, YGO TOURNAMENT,  DAY 1 - EDISON SINGLES",
-          "sold_out": false
+          "sold_out": true
         }
       },
       "price": 65.0,
-      "status": "active",
+      "status": "sold-out",
       "url": "https://www.yggdrasilmaterias.com/product/lds-raleigh-2-ygo-tournament-day-1-edison-singles"
     },
     "121006473": {
